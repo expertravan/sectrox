@@ -1,7 +1,12 @@
 # SECTROX AI
 
-A private, considered AI workspace — chat, images, voice calls, photo tools and personas in one static page.
+A private, considered AI workspace — chat, image generation, live voice calls, photo tools and personas in one static page.
 
-Built by Abhishek Kumar.
+Designed and developed by **Abhishek Kumar**.
 
-Live: https://expertravan.github.io/sectrox/
+- Live: https://expertravan.github.io/sectrox/
+- Licence: proprietary, all rights reserved (see LICENSE)
+
+## Notes
+- The published build is minified and domain-locked to the official hosts.
+- The readable source is kept privately by the author.
